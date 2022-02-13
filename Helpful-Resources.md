@@ -2,6 +2,9 @@ Some videos/sites that are helpful for our project:
 
 **Videos**:
 
+SEU Tech Angular Workshops:
+* [Workshops - Angular](https://vimeo.com/showcase/5252322)
+
 This is a great overview for creating MEAN apps:
 * [Angular - Node - MongoDB & Express (MEAN) Tutorial for Beginners - Getting Started](https://youtu.be/1tRLveSyNz8)
 
